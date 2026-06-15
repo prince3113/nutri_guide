@@ -1,6 +1,8 @@
 from app import create_app, db
 from app.models import *
 
+import utils.transport
+import utils.session
 app = create_app()
 
 with app.app_context():
